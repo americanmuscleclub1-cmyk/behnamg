@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { AnimatePresence, MotionConfig, motion } from 'motion/react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { CategoryId, I18N, Lang, SITE } from './data/portfolioData';
 import { IntroLoader } from './components/IntroLoader';
 import { CustomCursor } from './components/CustomCursor';
@@ -112,6 +113,7 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <div className="min-h-screen relative">
+        <SpeedInsights />
         <IntroLoader lang={lang} onComplete={handleLoaderComplete} />
 
         {/* Ambient Aurora & Subtle Grain */}
